@@ -26,8 +26,13 @@ environment:
 #  * a list of values (enums only)
 #  * an optional separator (list only)
 vars:
-  name:
+  filename:
     type: string
-    description: Your name
-    default: Dash
-    prompt: What is your name?
+    description: widget filename
+    default: widget
+    prompt: What is the filename?
+  isStateless:
+    type: boolean
+    description: make a stateless widget
+    default: true
+    prompt: is stateless?
